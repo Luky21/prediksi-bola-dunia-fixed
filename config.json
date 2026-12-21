@@ -1,0 +1,17 @@
+{
+  "timezone": "Asia/Jakarta",
+  "provider": "ESPN public scoreboard",
+  "model": "Poisson",
+  "schedule": {
+    "lookahead_days": 14,
+    "history_days": 120,
+    "refresh_interval_seconds": 900,
+    "cache_ttl_seconds": 900
+  },
+  "prediction": {
+    "method": "poisson",
+    "markets": ["1X2", "correct_score", "over_under", "btts", "half_time_score"],
+    "show_missing_as_null": true,
+    "use_bookmaker_odds": false
+  }
+}
